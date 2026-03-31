@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns">
+    <key attr.name="parameters" for="graph" id="parameters"/>
+    <key attr.name="variables" for="graph" id="variables"/>
+    <key attr.name="arguments" for="node" id="arguments"/>
+    <key attr.name="name" attr.type="string" for="graph"/>
+    <key attr.name="delay" attr.type="string" for="edge"/>
+    <graph edgedefault="directed">
+        <data key="name">top_independent</data>
+        <node expr="5.0" id="NUM_MAJOR_CYCLES" kind="param"/>
+        <node expr="512.0" id="GRID_SIZE" kind="param"/>
+        <node expr="10000.0" id="NUM_VIS" kind="param"/>
+        <node expr="2.0" id="NUM_NODES" kind="param"/>
+        <node id="set_up" kind="actor">
+            <port kind="cfg_input" name="NUM_MAJOR_CYCLES"/>
+            <port kind="cfg_input" name="GRID_SIZE"/>
+            <port kind="cfg_input" name="NUM_VIS"/>
+            <port annotation="NONE" expr="1.0" kind="input" name="in"/>
+            <port annotation="NONE" expr="1.0*NUM_MAJOR_CYCLES" kind="output" name="config"/>
+            <port annotation="NONE" expr="GRID_SIZE * GRID_SIZE*NUM_MAJOR_CYCLES" kind="output" name="clean_psf"/>
+            <port annotation="NONE" expr="GRID_SIZE * GRID_SIZE*NUM_MAJOR_CYCLES" kind="output" name="psf_halfdims"/>
+            <port annotation="NONE" expr="17.0*NUM_MAJOR_CYCLES" kind="output" name="gridding_kernel_supports"/>
+            <port annotation="NONE" expr="108800.0*NUM_MAJOR_CYCLES" kind="output" name="gridding_kernels"/>
+            <port annotation="NONE" expr="GRID_SIZE * GRID_SIZE*NUM_MAJOR_CYCLES" kind="output" name="psf"/>
+            <port annotation="NONE" expr="1596.0*NUM_MAJOR_CYCLES" kind="output" name="receiver_pairs"/>
+            <port annotation="NONE" expr="NUM_VIS*NUM_MAJOR_CYCLES" kind="output" name="vis_uvw_coords"/>
+            <port annotation="NONE" expr="17.0*NUM_MAJOR_CYCLES" kind="output" name="degridding_kernel_supports"/>
+            <port annotation="NONE" expr="108800.0*NUM_MAJOR_CYCLES" kind="output" name="degridding_kernels"/>
+            <port annotation="NONE" expr="15960.0*NUM_MAJOR_CYCLES" kind="output" name="gains"/>
+            <port annotation="NONE" expr="NUM_VIS*NUM_MAJOR_CYCLES" kind="output" name="measured_visibilities"/>
+            <port annotation="NONE" expr="GRID_SIZE / 2*NUM_MAJOR_CYCLES" kind="output" name="prolate"/>
+        </node>
+        <node id="delta" kind="actor">
+            <port kind="cfg_input" name="GRID_SIZE"/>
+            <port kind="cfg_input" name="NUM_VIS"/>
+            <port annotation="NONE" expr="1.0" kind="input" name="config"/>
+            <port annotation="NONE" expr="GRID_SIZE * GRID_SIZE" kind="input" name="image_estimate"/>
+            <port annotation="NONE" expr="200.0" kind="input" name="source_list"/>
+            <port annotation="NONE" expr="1.0" kind="input" name="num_source"/>
+            <port annotation="NONE" expr="17.0" kind="input" name="gridding_kernel_supports"/>
+            <port annotation="NONE" expr="108800.0" kind="input" name="gridding_kernels"/>
+            <port annotation="NONE" expr="GRID_SIZE * GRID_SIZE" kind="input" name="psf"/>
+            <port annotation="NONE" expr="1596.0" kind="input" name="receiver_pairs"/>
+            <port annotation="NONE" expr="NUM_VIS" kind="input" name="vis_uvw_coords"/>
+            <port annotation="NONE" expr="17.0" kind="input" name="degridding_kernel_supports"/>
+            <port annotation="NONE" expr="108800.0" kind="input" name="degridding_kernels"/>
+            <port annotation="NONE" expr="15960.0" kind="input" name="gains"/>
+            <port annotation="NONE" expr="NUM_VIS" kind="input" name="measured_visibilities"/>
+            <port annotation="NONE" expr="GRID_SIZE / 2" kind="input" name="prolate"/>
+            <port annotation="NONE" expr="GRID_SIZE * GRID_SIZE" kind="output" name="delta_image"/>
+            <port annotation="NONE" expr="GRID_SIZE * GRID_SIZE" kind="output" name="image_model"/>
+        </node>
+        <node id="psi" kind="actor">
+            <port kind="cfg_input" name="GRID_SIZE"/>
+            <port kind="cfg_input" name="NUM_NODES"/>
+            <port annotation="NONE" expr="GRID_SIZE * GRID_SIZE*NUM_NODES" kind="input" name="delta_image"/>
+            <port annotation="NONE" expr="GRID_SIZE * GRID_SIZE*NUM_NODES" kind="input" name="clean_psf"/>
+            <port annotation="NONE" expr="GRID_SIZE * GRID_SIZE*NUM_NODES" kind="input" name="psf_halfdims"/>
+            <port annotation="NONE" expr="GRID_SIZE * GRID_SIZE*NUM_NODES" kind="input" name="image_model"/>
+            <port annotation="NONE" expr="1.0*NUM_NODES" kind="output" name="num_source"/>
+            <port annotation="NONE" expr="200.0*NUM_NODES" kind="output" name="source_list"/>
+            <port annotation="NONE" expr="GRID_SIZE * GRID_SIZE*NUM_NODES" kind="output" name="image_estimate"/>
+        </node>
+        <node id="src" kind="actor">
+            <port kind="cfg_input" name="NUM_NODES"/>
+            <port annotation="NONE" expr="NUM_NODES" kind="output" name="out"/>
+        </node>
+        <node expr="GRID_SIZE * GRID_SIZE*NUM_NODES" getter="" id="psi_out__delta_in_2" kind="delay" level="permanent" setter="">
+            <port annotation="NONE" expr="GRID_SIZE * GRID_SIZE*NUM_NODES" kind="input" name="set"/>
+            <port annotation="NONE" expr="GRID_SIZE * GRID_SIZE*NUM_NODES" kind="output" name="get"/>
+        </node>
+        <node expr="200.0*NUM_NODES" getter="" id="psi_source_list__delta_source_list" kind="delay" level="permanent" setter="">
+            <port annotation="NONE" expr="200.0*NUM_NODES" kind="input" name="set"/>
+            <port annotation="NONE" expr="200.0*NUM_NODES" kind="output" name="get"/>
+        </node>
+        <node expr="1.0*NUM_NODES" getter="" id="psi_num_source__delta_num_source" kind="delay" level="permanent" setter="">
+            <port annotation="NONE" expr="1.0*NUM_NODES" kind="input" name="set"/>
+            <port annotation="NONE" expr="1.0*NUM_NODES" kind="output" name="get"/>
+        </node>
+        <edge expr="GRID_SIZE * GRID_SIZE*NUM_NODES" kind="fifo" source="psi" sourceport="image_estimate" target="delta" targetport="image_estimate" type="PRECISION">
+            <data key="delay">psi_out__delta_in_2</data>
+        </edge>
+        <edge expr="200.0*NUM_NODES" kind="fifo" source="psi" sourceport="source_list" target="delta" targetport="source_list" type="PRECISION3">
+            <data key="delay">psi_source_list__delta_source_list</data>
+        </edge>
+        <edge expr="1.0*NUM_NODES" kind="fifo" source="psi" sourceport="num_source" target="delta" targetport="num_source" type="int">
+            <data key="delay">psi_num_source__delta_num_source</data>
+        </edge>
+        <edge kind="fifo" source="set_up" sourceport="config" target="delta" targetport="config" type="int"/>
+        <edge kind="fifo" source="delta" sourceport="delta_image" target="psi" targetport="delta_image" type="PRECISION"/>
+        <edge kind="fifo" source="set_up" sourceport="gridding_kernel_supports" target="delta" targetport="gridding_kernel_supports" type="int2"/>
+        <edge kind="fifo" source="set_up" sourceport="gridding_kernels" target="delta" targetport="gridding_kernels" type="PRECISION2"/>
+        <edge kind="fifo" source="set_up" sourceport="psf" target="delta" targetport="psf" type="PRECISION"/>
+        <edge kind="fifo" source="set_up" sourceport="receiver_pairs" target="delta" targetport="receiver_pairs" type="int2"/>
+        <edge kind="fifo" source="set_up" sourceport="vis_uvw_coords" target="delta" targetport="vis_uvw_coords" type="PRECISION3"/>
+        <edge kind="fifo" source="set_up" sourceport="degridding_kernel_supports" target="delta" targetport="degridding_kernel_supports" type="int2"/>
+        <edge kind="fifo" source="set_up" sourceport="degridding_kernels" target="delta" targetport="degridding_kernels" type="PRECISION2"/>
+        <edge kind="fifo" source="set_up" sourceport="gains" target="delta" targetport="gains" type="int2"/>
+        <edge kind="fifo" source="set_up" sourceport="measured_visibilities" target="delta" targetport="measured_visibilities" type="PRECISION2"/>
+        <edge kind="fifo" source="set_up" sourceport="prolate" target="delta" targetport="prolate" type="PRECISION"/>
+        <edge kind="fifo" source="set_up" sourceport="clean_psf" target="psi" targetport="clean_psf" type="PRECISION"/>
+        <edge kind="fifo" source="set_up" sourceport="psf_halfdims" target="psi" targetport="psf_halfdims" type="int2"/>
+        <edge kind="fifo" source="delta" sourceport="image_model" target="psi" targetport="image_model" type="PRECISION"/>
+        <edge kind="fifo" source="src" sourceport="out" target="set_up" targetport="in" type="int"/>
+        <edge kind="dependency" source="NUM_MAJOR_CYCLES" target="set_up" targetport="NUM_MAJOR_CYCLES"/>
+        <edge kind="dependency" source="GRID_SIZE" target="set_up" targetport="GRID_SIZE"/>
+        <edge kind="dependency" source="NUM_VIS" target="set_up" targetport="NUM_VIS"/>
+        <edge kind="dependency" source="GRID_SIZE" target="delta" targetport="GRID_SIZE"/>
+        <edge kind="dependency" source="NUM_VIS" target="delta" targetport="NUM_VIS"/>
+        <edge kind="dependency" source="GRID_SIZE" target="psi" targetport="GRID_SIZE"/>
+        <edge kind="dependency" source="GRID_SIZE" target="psi_out__delta_in_2"/>
+        <edge kind="dependency" source="NUM_NODES" target="src" targetport="NUM_NODES"/>
+        <edge kind="dependency" source="NUM_NODES" target="psi_out__delta_in_2"/>
+        <edge kind="dependency" source="NUM_NODES" target="psi_source_list__delta_source_list"/>
+        <edge kind="dependency" source="NUM_NODES" target="psi_num_source__delta_num_source"/>
+        <edge kind="dependency" source="NUM_NODES" target="psi" targetport="NUM_NODES"/>
+    </graph>
+</graphml>

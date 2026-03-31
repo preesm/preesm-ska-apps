@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<scenario>
+    <flags>
+        <sizesAreInBit/>
+    </flags>
+    <files>
+        <algorithm url="/org.ietr.preesm.distribution/Algo/top_centralized.pi"/>
+        <architecture url="/org.ietr.preesm.distribution/Archi/16CoresX86.slam"/>
+        <codegenDirectory url="/org.ietr.preesm.distribution/Code/generated/"/>
+    </files>
+    <constraints excelUrl="">
+        <constraintGroup>
+            <operator name="Core0"/>
+            <task name="top_independent/set_up"/>
+            <task name="top_independent/delta"/>
+            <task name="top_independent/psi"/>
+            <task name="top_independent/src"/>
+        </constraintGroup>
+        <constraintGroup>
+            <operator name="Core1"/>
+            <task name="top_independent/set_up"/>
+            <task name="top_independent/delta"/>
+            <task name="top_independent/psi"/>
+            <task name="top_independent/src"/>
+        </constraintGroup>
+        <constraintGroup>
+            <operator name="Core2"/>
+            <task name="top_independent/set_up"/>
+            <task name="top_independent/delta"/>
+            <task name="top_independent/psi"/>
+            <task name="top_independent/src"/>
+        </constraintGroup>
+        <constraintGroup>
+            <operator name="Core3"/>
+            <task name="top_independent/set_up"/>
+            <task name="top_independent/delta"/>
+            <task name="top_independent/psi"/>
+            <task name="top_independent/src"/>
+        </constraintGroup>
+        <constraintGroup>
+            <operator name="Core4"/>
+            <task name="top_independent/set_up"/>
+            <task name="top_independent/delta"/>
+            <task name="top_independent/psi"/>
+            <task name="top_independent/src"/>
+        </constraintGroup>
+        <constraintGroup>
+            <operator name="Core5"/>
+            <task name="top_independent/set_up"/>
+            <task name="top_independent/delta"/>
+            <task name="top_independent/psi"/>
+            <task name="top_independent/src"/>
+        </constraintGroup>
+        <constraintGroup>
+            <operator name="Core6"/>
+            <task name="top_independent/set_up"/>
+            <task name="top_independent/delta"/>
+            <task name="top_independent/psi"/>
+            <task name="top_independent/src"/>
+        </constraintGroup>
+        <constraintGroup>
+            <operator name="Core7"/>
+            <task name="top_independent/set_up"/>
+            <task name="top_independent/delta"/>
+            <task name="top_independent/psi"/>
+            <task name="top_independent/src"/>
+        </constraintGroup>
+        <constraintGroup>
+            <operator name="Core8"/>
+            <task name="top_independent/set_up"/>
+            <task name="top_independent/delta"/>
+            <task name="top_independent/psi"/>
+            <task name="top_independent/src"/>
+        </constraintGroup>
+        <constraintGroup>
+            <operator name="Core9"/>
+            <task name="top_independent/set_up"/>
+            <task name="top_independent/delta"/>
+            <task name="top_independent/psi"/>
+            <task name="top_independent/src"/>
+        </constraintGroup>
+        <constraintGroup>
+            <operator name="Core10"/>
+            <task name="top_independent/set_up"/>
+            <task name="top_independent/delta"/>
+            <task name="top_independent/psi"/>
+            <task name="top_independent/src"/>
+        </constraintGroup>
+        <constraintGroup>
+            <operator name="Core11"/>
+            <task name="top_independent/set_up"/>
+            <task name="top_independent/delta"/>
+            <task name="top_independent/psi"/>
+            <task name="top_independent/src"/>
+        </constraintGroup>
+        <constraintGroup>
+            <operator name="Core12"/>
+            <task name="top_independent/set_up"/>
+            <task name="top_independent/delta"/>
+            <task name="top_independent/psi"/>
+            <task name="top_independent/src"/>
+        </constraintGroup>
+        <constraintGroup>
+            <operator name="Core13"/>
+            <task name="top_independent/set_up"/>
+            <task name="top_independent/delta"/>
+            <task name="top_independent/psi"/>
+            <task name="top_independent/src"/>
+        </constraintGroup>
+        <constraintGroup>
+            <operator name="Core14"/>
+            <task name="top_independent/set_up"/>
+            <task name="top_independent/delta"/>
+            <task name="top_independent/psi"/>
+            <task name="top_independent/src"/>
+        </constraintGroup>
+        <constraintGroup>
+            <operator name="Core15"/>
+            <task name="top_independent/set_up"/>
+            <task name="top_independent/delta"/>
+            <task name="top_independent/psi"/>
+            <task name="top_independent/src"/>
+        </constraintGroup>
+    </constraints>
+    <timings excelUrl="">
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="top_independent/set_up"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="top_independent/delta"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="top_independent/psi"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="top_independent/src"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="top_independent/psi_out__delta_in_2"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="top_independent/psi_source_list__delta_source_list"/>
+        <timing opname="x86" time="100" timingtype="EXECUTION_TIME" vertexname="top_independent/psi_num_source__delta_num_source"/>
+    </timings>
+    <simuParams>
+        <mainCore>Core0</mainCore>
+        <mainComNode>shared_mem</mainComNode>
+        <averageDataSize>1000</averageDataSize>
+        <dataTypes>
+            <dataType name="PRECISION" size="8"/>
+            <dataType name="PRECISION3" size="8"/>
+            <dataType name="int" size="32"/>
+            <dataType name="int2" size="8"/>
+            <dataType name="PRECISION2" size="8"/>
+        </dataTypes>
+        <specialVertexOperators>
+            <specialVertexOperator path="Core0"/>
+            <specialVertexOperator path="Core1"/>
+            <specialVertexOperator path="Core2"/>
+            <specialVertexOperator path="Core3"/>
+            <specialVertexOperator path="Core4"/>
+            <specialVertexOperator path="Core5"/>
+            <specialVertexOperator path="Core6"/>
+            <specialVertexOperator path="Core7"/>
+            <specialVertexOperator path="Core8"/>
+            <specialVertexOperator path="Core9"/>
+            <specialVertexOperator path="Core10"/>
+            <specialVertexOperator path="Core11"/>
+            <specialVertexOperator path="Core12"/>
+            <specialVertexOperator path="Core13"/>
+            <specialVertexOperator path="Core14"/>
+            <specialVertexOperator path="Core15"/>
+        </specialVertexOperators>
+    </simuParams>
+    <parameterValues/>
+    <papifyConfigs xmlUrl=""/>
+    <energyConfigs xmlUrl="">
+        <performanceObjective objectiveEPS="0.0"/>
+        <peActorsEnergy/>
+    </energyConfigs>
+</scenario>

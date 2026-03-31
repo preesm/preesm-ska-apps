@@ -1,0 +1,115 @@
+Bootstrap: library
+From: ubuntu:22.04
+
+%labels
+    Maintainer Ophélie Renaud
+
+
+%environment
+    # Toujours 1 thread OpenMP par rank MPI
+    export OMP_NUM_THREADS=1
+
+    # Chemins standards
+    export PATH=/usr/local/bin:$PATH
+    export LD_LIBRARY_PATH=/usr/local/lib:$LD_LIBRARY_PATH
+
+
+%files
+    # Ton code embarqué dans l’image
+    ./code_dft_joint_nnode_ms /code_dft_joint_nnode_ms
+
+
+%post
+    set -e
+
+    echo "========================================"
+    echo " Installing build dependencies"
+    echo "========================================"
+
+    apt-get update
+    apt-get install -y --no-install-recommends \
+        ca-certificates \
+        build-essential \
+        gcc g++ gfortran \
+        git wget \
+        flex bison \
+        pkg-config \
+        libblas-dev liblapack-dev \
+        libcfitsio-dev wcslib-dev \
+        libfftw3-dev \
+        libhdf5-serial-dev \
+        python3-numpy \
+        libboost-all-dev \
+        libgsl-dev \
+        libreadline-dev
+
+    update-ca-certificates
+
+
+    echo "========================================"
+    echo " Installing recent CMake"
+    echo "========================================"
+
+    export CMAKE_VER=3.31.4
+    wget -q https://github.com/Kitware/CMake/releases/download/v${CMAKE_VER}/cmake-${CMAKE_VER}-linux-x86_64.tar.gz
+    tar -xzf cmake-${CMAKE_VER}-linux-x86_64.tar.gz
+    mv cmake-${CMAKE_VER}-linux-x86_64 /opt/cmake
+    ln -s /opt/cmake/bin/cmake /usr/local/bin/cmake
+
+    cmake --version
+
+
+    echo "========================================"
+    echo " Building Casacore inside container"
+    echo "========================================"
+
+    git clone --depth 1 https://github.com/casacore/casacore /opt/casacore
+    cd /opt/casacore
+
+    mkdir build && cd build
+    cmake .. \
+        -DCMAKE_CXX_STANDARD=17 \
+        -DBUILD_PYTHON=OFF \
+        -DDATA_DIR=/usr/local/share/casacore/data
+
+    make -j$(nproc)
+    make install
+    ldconfig
+
+
+    echo "========================================"
+    echo " Building your DFT Pipeline (NO MPI runtime)"
+    echo "========================================"
+
+    cd /code_dft_joint_nnode_ms
+    rm -rf build
+    mkdir build && cd build
+
+    # ⚠️ On compile avec gcc/g++
+    # MPI sera fourni au runtime par Ruche via --mpi
+    cmake .. \
+        -DCMAKE_C_COMPILER=gcc \
+        -DCMAKE_CXX_COMPILER=g++ \
+        -DUSE_MPI=ON \
+        -DCMAKE_CXX_STANDARD=17 \
+        -DCMAKE_CXX_EXTENSIONS=OFF
+
+    make -j$(nproc)
+
+    # Installation du binaire
+    cp ../DFT_Pipeline /usr/local/bin/dft
+    chmod +x /usr/local/bin/dft
+
+
+    echo "========================================"
+    echo " Cleaning"
+    echo "========================================"
+
+    apt-get clean
+    rm -rf /var/lib/apt/lists/*
+
+
+%runscript
+    echo "Running DFT Pipeline inside container"
+    exec /usr/local/bin/dft "$@"
+

@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<data>
+    <event color="#c896fa" end="1" mapping="Core0" start="0" title="src_0 (x1)">Step_src_0_(x1).</event>
+    <event color="#ffa54f" end="2" mapping="Core0" start="1" title="explode_src_0_out (x1)">Step_explode_src_0_out_(x1).</event>
+    <event color="#c896fa" end="102" mapping="Core0" start="2" title="set_up_0 (x1)">Step_set_up_0_(x1).</event>
+    <event color="#ffa54f" end="103" mapping="Core0" start="102" title="explode_set_up_0_config (x1)">Step_explode_set_up_0_config_(x1).</event>
+    <event color="#ffa54f" end="8390" mapping="Core0" start="4195" title="explode_delta_init_image_estimate_image_estimate (x1)">Step_explode_delta_init_image_estimate_image_estimate_(x1).</event>
+    <event color="#c896fa" end="10688" mapping="Core0" start="10588" title="delta_0 (x1)">Step_delta_0_(x1).</event>
+    <event color="#c896fa" end="10788" mapping="Core0" start="10688" title="psi_0 (x1)">Step_psi_0_(x1).</event>
+    <event color="#c896fa" end="10888" mapping="Core0" start="10788" title="delta_2 (x1)">Step_delta_2_(x1).</event>
+    <event color="#c896fa" end="10988" mapping="Core0" start="10888" title="psi_2 (x1)">Step_psi_2_(x1).</event>
+    <event color="#c896fa" end="11088" mapping="Core0" start="10988" title="delta_4 (x1)">Step_delta_4_(x1).</event>
+    <event color="#c896fa" end="11188" mapping="Core0" start="11088" title="psi_4 (x1)">Step_psi_4_(x1).</event>
+    <event color="#c896fa" end="11288" mapping="Core0" start="11188" title="delta_6 (x1)">Step_delta_6_(x1).</event>
+    <event color="#c896fa" end="11388" mapping="Core0" start="11288" title="psi_6 (x1)">Step_psi_6_(x1).</event>
+    <event color="#c896fa" end="11488" mapping="Core0" start="11388" title="delta_8 (x1)">Step_delta_8_(x1).</event>
+    <event color="#c896fa" end="11588" mapping="Core0" start="11488" title="psi_8 (x1)">Step_psi_8_(x1).</event>
+    <event color="#cd853f" end="15796" mapping="Core0" start="11601" title="implode_MPI_allgather_image_estimate_end_out_out (x1)">Step_implode_MPI_allgather_image_estimate_end_out_out_(x1).</event>
+    <event color="#ffa54f" end="10588" mapping="Core1" start="102" title="explode_set_up_0_psf (x1)">Step_explode_set_up_0_psf_(x1).</event>
+    <event color="#c896fa" end="10688" mapping="Core1" start="10588" title="delta_1 (x1)">Step_delta_1_(x1).</event>
+    <event color="#c896fa" end="10788" mapping="Core1" start="10688" title="psi_1 (x1)">Step_psi_1_(x1).</event>
+    <event color="#c896fa" end="10888" mapping="Core1" start="10788" title="delta_3 (x1)">Step_delta_3_(x1).</event>
+    <event color="#c896fa" end="10988" mapping="Core1" start="10888" title="psi_3 (x1)">Step_psi_3_(x1).</event>
+    <event color="#c896fa" end="11101" mapping="Core1" start="11001" title="delta_5 (x1)">Step_delta_5_(x1).</event>
+    <event color="#c896fa" end="11201" mapping="Core1" start="11101" title="psi_5 (x1)">Step_psi_5_(x1).</event>
+    <event color="#c896fa" end="11301" mapping="Core1" start="11201" title="delta_7 (x1)">Step_delta_7_(x1).</event>
+    <event color="#c896fa" end="11401" mapping="Core1" start="11301" title="psi_7 (x1)">Step_psi_7_(x1).</event>
+    <event color="#c896fa" end="11501" mapping="Core1" start="11401" title="delta_9 (x1)">Step_delta_9_(x1).</event>
+    <event color="#c896fa" end="11601" mapping="Core1" start="11501" title="psi_9 (x1)">Step_psi_9_(x1).</event>
+    <event color="#cd853f" end="11605" mapping="Core1" start="11601" title="implode_psi_end_source_list_source_list (x1)">Step_implode_psi_end_source_list_source_list_(x1).</event>
+    <event color="#ffa54f" end="4455" mapping="Core2" start="102" title="explode_set_up_0_gridding_kernels (x1)">Step_explode_set_up_0_gridding_kernels_(x1).</event>
+    <event color="#cd853f" end="11602" mapping="Core2" start="11601" title="implode_psi_end_num_source_num_source (x1)">Step_implode_psi_end_num_source_num_source_(x1).</event>
+    <event color="#ffa54f" end="4455" mapping="Core3" start="102" title="explode_set_up_0_degridding_kernels (x1)">Step_explode_set_up_0_degridding_kernels_(x1).</event>
+    <event color="#d7e4bd" end="4195" mapping="Core4" start="0" title="delta_init_image_estimate (x1)">Step_delta_init_image_estimate_(x1).</event>
+    <event color="#e6b9b8" end="19991" mapping="Core4" start="15796" title="MPI_allgather_image_estimate_end_out (x1)">Step_MPI_allgather_image_estimate_end_out_(x1).</event>
+    <event color="#ffa54f" end="741" mapping="Core5" start="102" title="explode_set_up_0_gains (x1)">Step_explode_set_up_0_gains_(x1).</event>
+    <event color="#ffa54f" end="503" mapping="Core6" start="102" title="explode_set_up_0_vis_uvw_coords (x1)">Step_explode_set_up_0_vis_uvw_coords_(x1).</event>
+    <event color="#ffa54f" end="567" mapping="Core6" start="503" title="explode_set_up_1_receiver_pairs (x1)">Step_explode_set_up_1_receiver_pairs_(x1).</event>
+    <event color="#ffa54f" end="503" mapping="Core7" start="102" title="explode_set_up_0_measured_visibilities (x1)">Step_explode_set_up_0_measured_visibilities_(x1).</event>
+    <event color="#ffa54f" end="504" mapping="Core7" start="503" title="explode_set_up_1_config (x1)">Step_explode_set_up_1_config_(x1).</event>
+    <event color="#ffa54f" end="505" mapping="Core7" start="504" title="explode_set_up_1_degridding_kernel_supports (x1)">Step_explode_set_up_1_degridding_kernel_supports_(x1).</event>
+    <event color="#ffa54f" end="516" mapping="Core7" start="505" title="explode_set_up_1_prolate (x1)">Step_explode_set_up_1_prolate_(x1).</event>
+    <event color="#ffa54f" end="11002" mapping="Core7" start="516" title="explode_set_up_1_psf_halfdims (x1)">Step_explode_set_up_1_psf_halfdims_(x1).</event>
+    <event color="#ffa54f" end="166" mapping="Core8" start="102" title="explode_set_up_0_receiver_pairs (x1)">Step_explode_set_up_0_receiver_pairs_(x1).</event>
+    <event color="#ffa54f" end="567" mapping="Core8" start="166" title="explode_set_up_1_measured_visibilities (x1)">Step_explode_set_up_1_measured_visibilities_(x1).</event>
+    <event color="#ffa54f" end="113" mapping="Core9" start="102" title="explode_set_up_0_prolate (x1)">Step_explode_set_up_0_prolate_(x1).</event>
+    <event color="#ffa54f" end="10599" mapping="Core9" start="113" title="explode_set_up_1_clean_psf (x1)">Step_explode_set_up_1_clean_psf_(x1).</event>
+    <event color="#ffa54f" end="10600" mapping="Core9" start="10599" title="explode_set_up_1_gridding_kernel_supports (x1)">Step_explode_set_up_1_gridding_kernel_supports_(x1).</event>
+    <event color="#ffa54f" end="11001" mapping="Core9" start="10600" title="explode_set_up_1_vis_uvw_coords (x1)">Step_explode_set_up_1_vis_uvw_coords_(x1).</event>
+    <event color="#d7e4bd" end="4" mapping="Core10" start="0" title="delta_init_source_list (x1)">Step_delta_init_source_list_(x1).</event>
+    <event color="#ffa54f" end="8" mapping="Core10" start="4" title="explode_delta_init_source_list_source_list (x1)">Step_explode_delta_init_source_list_source_list_(x1).</event>
+    <event color="#ffa54f" end="103" mapping="Core10" start="102" title="explode_set_up_0_gridding_kernel_supports (x1)">Step_explode_set_up_0_gridding_kernel_supports_(x1).</event>
+    <event color="#ffa54f" end="4456" mapping="Core10" start="103" title="explode_set_up_1_degridding_kernels (x1)">Step_explode_set_up_1_degridding_kernels_(x1).</event>
+    <event color="#e6b9b8" end="11609" mapping="Core10" start="11605" title="psi_end_source_list (x1)">Step_psi_end_source_list_(x1).</event>
+    <event color="#d7e4bd" end="1" mapping="Core11" start="0" title="delta_init_num_source (x1)">Step_delta_init_num_source_(x1).</event>
+    <event color="#ffa54f" end="2" mapping="Core11" start="1" title="explode_delta_init_num_source_num_source (x1)">Step_explode_delta_init_num_source_num_source_(x1).</event>
+    <event color="#ffa54f" end="103" mapping="Core11" start="102" title="explode_set_up_0_degridding_kernel_supports (x1)">Step_explode_set_up_0_degridding_kernel_supports_(x1).</event>
+    <event color="#ffa54f" end="742" mapping="Core11" start="103" title="explode_set_up_1_gains (x1)">Step_explode_set_up_1_gains_(x1).</event>
+    <event color="#e6b9b8" end="11603" mapping="Core11" start="11602" title="psi_end_num_source (x1)">Step_psi_end_num_source_(x1).</event>
+    <event color="#ffa54f" end="10588" mapping="Core12" start="102" title="explode_set_up_0_clean_psf (x1)">Step_explode_set_up_0_clean_psf_(x1).</event>
+    <event color="#ffa54f" end="10588" mapping="Core13" start="102" title="explode_set_up_0_psf_halfdims (x1)">Step_explode_set_up_0_psf_halfdims_(x1).</event>
+    <event color="#c896fa" end="102" mapping="Core14" start="2" title="set_up_1 (x1)">Step_set_up_1_(x1).</event>
+    <event color="#ffa54f" end="10588" mapping="Core14" start="102" title="explode_set_up_1_psf (x1)">Step_explode_set_up_1_psf_(x1).</event>
+    <event color="#ffa54f" end="4455" mapping="Core15" start="102" title="explode_set_up_1_gridding_kernels (x1)">Step_explode_set_up_1_gridding_kernels_(x1).</event>
+    <perfs impl_length="19991" impl_nbCores="16" impl_nbUsedCores="16" span="19978" work="102368">
+        <core id="Core0" load="9493" used_mem="129497888">Core_Core0.</core>
+        <core id="Core1" load="11490" used_mem="92021520">Core_Core1.</core>
+        <core id="Core2" load="4354" used_mem="8704128">Core_Core2.</core>
+        <core id="Core3" load="4353" used_mem="8704000">Core_Core3.</core>
+        <core id="Core4" load="8390" used_mem="8388608">Core_Core4.</core>
+        <core id="Core5" load="639" used_mem="1276800">Core_Core5.</core>
+        <core id="Core6" load="465" used_mem="927680">Core_Core6.</core>
+        <core id="Core7" load="10900" used_mem="21793680">Core_Core7.</core>
+        <core id="Core8" load="465" used_mem="927680">Core_Core8.</core>
+        <core id="Core9" load="10899" used_mem="21793360">Core_Core9.</core>
+        <core id="Core10" load="4366" used_mem="8714960">Core_Core10.</core>
+        <core id="Core11" load="643" used_mem="1278352">Core_Core11.</core>
+        <core id="Core12" load="10486" used_mem="20971520">Core_Core12.</core>
+        <core id="Core13" load="10486" used_mem="20971520">Core_Core13.</core>
+        <core id="Core14" load="10586" used_mem="52161072">Core_Core14.</core>
+        <core id="Core15" load="4353" used_mem="8704000">Core_Core15.</core>
+    </perfs>
+</data>
